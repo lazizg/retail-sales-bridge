@@ -1,0 +1,5 @@
+scenario,oct_gbp,nov_gbp,change_gbp,change_pct
+All calendar days,1062557.660,1432322.490,369764.830,34.8
+Last 28 days,990525.370,1359477.550,368952.180,37.25
+Omit largest sale each month,1040351.660,1379381.550,339029.890,32.59
+One copy per exact line,1061581.220,1426712.040,365130.820,34.39

@@ -1,0 +1,11 @@
+line_type,line_count,repeated_copies,unknown_customer_lines,missing_labels,missing_prices,zero_prices,signed_gbp
+sale,527667,5221,131420,0,0,0,10270044.733
+cancellation,8701,36,165,0,0,0,-478694.180
+zero_price,2496,5,2462,1444,0,2496,0.000
+shipping,2191,0,765,7,0,9,280647.120
+adjustment,575,5,110,0,0,6,-79733.700
+fee,87,0,59,0,0,0,-236629.569
+discount,77,0,0,0,0,0,-5696.220
+sample,63,1,63,0,0,0,-3049.390
+voucher,35,0,35,2,0,3,769.140
+packing,17,0,1,1,0,1,90.000
